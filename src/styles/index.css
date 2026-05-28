@@ -1,0 +1,31 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+:root {
+	--scroll-track: #070707;
+	--scroll-thumb: linear-gradient(180deg, #FFD700, rgba(255, 150, 0, 0.8));
+}
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: #FFD700 var(--scroll-track);
+}
+
+::-webkit-scrollbar {
+	width: 10px;
+}
+
+::-webkit-scrollbar-track {
+	background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--scroll-thumb);
+	border-radius: 10px;
+	border: 2px solid var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(180deg, #FFE066, rgba(255, 170, 0, 0.9));
+}
